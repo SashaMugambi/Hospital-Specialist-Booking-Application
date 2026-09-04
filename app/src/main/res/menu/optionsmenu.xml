@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/Home"
+        android:title="Home"
+        android:icon="@drawable/dashboard"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/bookingsummary"
+        android:title="Booking summary"
+        android:icon="@drawable/clipboard"
+        app:showAsAction="ifRoom"
+        />
+    <item
+        android:id="@+id/signout"
+        android:title="Signout"
+        android:icon="@drawable/signout"
+        app:showAsAction="ifRoom"/>
+</menu>

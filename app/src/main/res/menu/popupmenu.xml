@@ -1,0 +1,8 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/item_option1"
+        android:title="Booked successfully" />
+    <item
+        android:id="@+id/item_option2"
+        android:title="Error. Cannot book since there are many people" />
+</menu>

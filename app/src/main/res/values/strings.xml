@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Metrocareapp</string>
+    <string name="Logodescription">Logo</string>
+    <string name="Usernamehint">Username</string>
+    <string name="Passwordhint">Password</string>
+    <string name="Login">Login</string>
+    <string name="mediadescription">Media</string>
+    <string name="firstname">First Name</string>
+    <string name="middlename">Middle Name</string>
+    <string name="lastname">Last Name</string>
+    <string name="yourname">Your Name</string>
+    <string name="youremail">Your Email</string>
+    <string name="idnumber">ID</string>
+    <string name="phonenumber">Phone Number</string>
+    <string name="signup">Sign Up Page</string>
+    <string name="helpertext">Its a Cat</string>
+    <string name="gender">Gender</string>
+    <string name="female">Female</string>
+    <string name="male">Male</string>
+    <string name="enter">Enter</string>
+    <string name="cancel">Cancel</string>
+    <string name="dropdown_description">Select an option from the dropdown</string>
+    <string name="category">Category</string>
+    <string name="physician">Booking</string>
+</resources>
